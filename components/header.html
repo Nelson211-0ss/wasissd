@@ -1,0 +1,36 @@
+<header class="sticky top-0 z-50 bg-[#022c22]/95 backdrop-blur-sm border-b border-white/10">
+  <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+    <div class="flex items-center justify-between h-14 sm:h-16 md:h-18">
+      <a href="index.html" class="flex items-center flex-shrink-0">
+        <img src="assets/WASI-logo.png" alt="WASI — Building a Resilient Future" class="h-9 sm:h-10 md:h-11 w-auto object-contain [mix-blend-mode:lighten]" />
+      </a>
+
+      <!-- Desktop navigation -->
+      <ul class="hidden md:flex items-center gap-6 lg:gap-8">
+        <li><a href="index.html" class="text-white/90 hover:text-emerald-300 transition font-medium inline-flex items-center gap-1.5"><i data-feather="home" class="feather"></i> Home</a></li>
+        <li><a href="about.html" class="text-white/90 hover:text-emerald-300 transition font-medium inline-flex items-center gap-1.5"><i data-feather="info" class="feather"></i> About</a></li>
+        <li><a href="programs.html" class="text-white/90 hover:text-emerald-300 transition font-medium inline-flex items-center gap-1.5"><i data-feather="folder" class="feather"></i> Programs</a></li>
+        <li><a href="impact.html" class="text-white/90 hover:text-emerald-300 transition font-medium inline-flex items-center gap-1.5"><i data-feather="trending-up" class="feather"></i> Impact</a></li>
+        <li><a href="contact.html" class="text-white/90 hover:text-emerald-300 transition font-medium inline-flex items-center gap-1.5"><i data-feather="mail" class="feather"></i> Contact</a></li>
+      </ul>
+
+      <!-- Hamburger button (mobile only) -->
+      <button id="hamburger-btn" type="button" class="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-emerald-400/50 aria-label="Toggle menu" aria-expanded="false">
+        <span id="hamburger-line-1" class="block w-6 h-0.5 bg-current rounded-full transition-all duration-200"></span>
+        <span id="hamburger-line-2" class="block w-6 h-0.5 bg-current rounded-full mt-1.5 transition-all duration-200"></span>
+        <span id="hamburger-line-3" class="block w-6 h-0.5 bg-current rounded-full mt-1.5 transition-all duration-200"></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu panel (full-width below header) -->
+    <div id="mobile-menu" class="hidden md:hidden fixed left-0 right-0 top-[3.5rem] bg-[#022c22] border-t border-white/10 shadow-lg max-h-[calc(100vh-3.5rem)] overflow-y-auto z-40" aria-hidden="true">
+      <ul class="py-4 px-4 space-y-1">
+        <li><a href="index.html" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-white/90 hover:bg-white/10 hover:text-emerald-300 transition font-medium"><i data-feather="home" class="feather" style="width:1.25em;height:1.25em"></i> Home</a></li>
+        <li><a href="about.html" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-white/90 hover:bg-white/10 hover:text-emerald-300 transition font-medium"><i data-feather="info" class="feather" style="width:1.25em;height:1.25em"></i> About</a></li>
+        <li><a href="programs.html" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-white/90 hover:bg-white/10 hover:text-emerald-300 transition font-medium"><i data-feather="folder" class="feather" style="width:1.25em;height:1.25em"></i> Programs</a></li>
+        <li><a href="impact.html" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-white/90 hover:bg-white/10 hover:text-emerald-300 transition font-medium"><i data-feather="trending-up" class="feather" style="width:1.25em;height:1.25em"></i> Impact</a></li>
+        <li><a href="contact.html" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-white/90 hover:bg-white/10 hover:text-emerald-300 transition font-medium"><i data-feather="mail" class="feather" style="width:1.25em;height:1.25em"></i> Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — WASI | Women Action for Sustainable Initiative</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wasi: { 950: '#022c22', 900: '#064e3b', 800: '#065f46', 700: '#047857' }
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; }
+    .feather { width: 1.25em; height: 1.25em; vertical-align: -0.2em; }
+  </style>
+</head>
+<body class="bg-[#022c22] text-white min-h-screen flex flex-col overflow-x-hidden">
+  <div id="header-placeholder">
+    <header class="sticky top-0 z-50 bg-[#022c22] border-b border-white/10">
+      <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center">
+        <span class="text-white font-bold">WASI</span>
+      </nav>
+    </header>
+  </div>
+
+  <main class="flex-1">
+    <section class="relative overflow-hidden py-16 md:py-24">
+      <img
+        src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1600&q=80"
+        alt="Community and sustainability"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-[#022c22]/85"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="max-w-2xl">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight inline-flex items-center gap-2 flex-wrap">
+            <i data-feather="info" class="feather text-emerald-300 flex-shrink-0" style="width:2rem;height:2rem"></i>
+            About <span class="text-emerald-300">WASI</span>
+          </h1>
+          <p class="mt-4 sm:mt-6 text-base sm:text-lg md:text-xl text-emerald-200">
+            Who we are, what we stand for, and how we work for a <span class="text-emerald-300 font-medium">sustainable future</span>.
+          </p>
+          <div class="mt-8 sm:mt-10 flex flex-wrap gap-4">
+            <a href="programs.html" class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg bg-white text-[#022c22] font-medium hover:bg-white/90 transition">
+              <i data-feather="folder" class="feather"></i>
+              Our Programs
+            </a>
+            <a href="contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg border-2 border-white text-white font-medium hover:bg-white/10 transition">
+              <i data-feather="mail" class="feather"></i>
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div class="animate-on-scroll">
+            <h2 class="text-2xl font-bold text-white mb-4">Our <span class="text-emerald-300">Story</span></h2>
+            <p class="text-white/90 leading-relaxed">
+              WASI — Women Action for Sustainable Initiative — is a non-governmental organization dedicated to advancing gender equality and environmental sustainability. We believe that women are powerful agents of change and that lasting development must be both inclusive and green.
+            </p>
+            <p class="mt-4 text-white/90 leading-relaxed">
+              We work with women-led initiatives, local communities, and partners worldwide to create lasting impact through education, advocacy, and practical programs that build resilience and opportunity.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="programs.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-[#022c22] font-medium hover:bg-white/90 transition">
+                <i data-feather="folder" class="feather"></i>
+                Our Programs
+              </a>
+              <a href="contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border-2 border-white text-white font-medium hover:bg-white/10 transition">
+                <i data-feather="mail" class="feather"></i>
+                Get in Touch
+              </a>
+            </div>
+          </div>
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 animate-on-scroll delay-2">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80"
+              alt="WASI team and community"
+              class="w-full h-80 object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-[#064e3b] border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-white mb-10 animate-on-scroll">Mission, Vision & <span class="text-emerald-300">Values</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-8 rounded-xl bg-[#022c22]/60 border border-white/10 animate-on-scroll delay-1">
+            <i data-feather="target" class="feather text-emerald-300 mb-4" style="width:2.5rem;height:2.5rem"></i>
+            <h3 class="font-semibold text-emerald-300 text-xl mb-2">Mission</h3>
+            <p class="text-white/85">To empower women as leaders and agents of sustainable development in their communities and beyond.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-[#022c22]/60 border border-white/10 animate-on-scroll delay-2">
+            <i data-feather="eye" class="feather text-emerald-300 mb-4" style="width:2.5rem;height:2.5rem"></i>
+            <h3 class="font-semibold text-emerald-300 text-xl mb-2">Vision</h3>
+            <p class="text-white/85">A world where women and nature thrive together in balance, with equity and sustainability at the heart of every decision.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-[#022c22]/60 border border-white/10 animate-on-scroll delay-3">
+            <i data-feather="heart" class="feather text-emerald-300 mb-4" style="width:2.5rem;height:2.5rem"></i>
+            <h3 class="font-semibold text-emerald-300 text-xl mb-2">Values</h3>
+            <p class="text-white/85">Equity, sustainability, community, integrity, and action. We lead by example and collaborate with respect.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-white mb-8 animate-on-scroll">Our <span class="text-emerald-300">Approach</span></h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="flex gap-4 items-start animate-on-scroll delay-1">
+            <span class="flex-shrink-0 w-12 h-12 rounded-lg bg-emerald-400/20 flex items-center justify-center">
+              <i data-feather="users" class="feather text-emerald-300"></i>
+            </span>
+            <div>
+              <h3 class="font-semibold text-emerald-300">Community-led</h3>
+              <p class="text-white/80 text-sm mt-1">Programs are designed with and for the communities we serve.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start animate-on-scroll delay-2">
+            <span class="flex-shrink-0 w-12 h-12 rounded-lg bg-emerald-400/20 flex items-center justify-center">
+              <i data-feather="award" class="feather text-emerald-300"></i>
+            </span>
+            <div>
+              <h3 class="font-semibold text-emerald-300">Evidence-based</h3>
+              <p class="text-white/80 text-sm mt-1">We measure impact and adapt based on what works.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start animate-on-scroll delay-3">
+            <span class="flex-shrink-0 w-12 h-12 rounded-lg bg-emerald-400/20 flex items-center justify-center">
+              <i data-feather="git-branch" class="feather text-emerald-300"></i>
+            </span>
+            <div>
+              <h3 class="font-semibold text-emerald-300">Partnership</h3>
+              <p class="text-white/80 text-sm mt-1">We work with NGOs, governments, and local organizations.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start animate-on-scroll delay-4">
+            <span class="flex-shrink-0 w-12 h-12 rounded-lg bg-emerald-400/20 flex items-center justify-center">
+              <i data-feather="leaf" class="feather text-emerald-300"></i>
+            </span>
+            <div>
+              <h3 class="font-semibold text-emerald-300">Sustainability</h3>
+              <p class="text-white/80 text-sm mt-1">Environmental and social sustainability guide all we do.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder">
+    <footer class="bg-[#022c22] border-t border-white/10 py-8 px-4 text-center text-white/80 text-sm">
+      &copy; <span id="footer-year"></span> WASI — Women Action for Sustainable Initiative
+    </footer>
+  </div>
+
+  <script src="js/load-components.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script>feather.replace();</script>
+</body>
+</html>

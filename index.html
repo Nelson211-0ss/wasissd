@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WASI — Women Action for Sustainable Initiative</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wasi: { 950: '#022c22', 900: '#064e3b', 800: '#065f46', 700: '#047857' }
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; }
+    .feather { width: 1.25em; height: 1.25em; vertical-align: -0.2em; }
+  </style>
+</head>
+<body class="bg-[#022c22] text-white min-h-screen flex flex-col overflow-x-hidden">
+  <div id="header-placeholder">
+    <header class="sticky top-0 z-50 bg-[#022c22] border-b border-white/10">
+      <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center">
+        <span class="text-white font-bold">WASI</span>
+      </nav>
+    </header>
+  </div>
+
+  <main class="flex-1">
+    <section class="relative overflow-hidden min-h-[70vh] sm:min-h-[85vh] flex items-center">
+      <img
+        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1600&q=80"
+        alt="Women in community"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-[#022c22]/85"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 md:py-28 w-full">
+        <div class="max-w-2xl">
+          <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold text-white tracking-tight leading-tight">
+            Women Action for Sustainable Initiative
+          </h1>
+          <p class="mt-4 sm:mt-6 text-base sm:text-lg md:text-xl text-emerald-200">
+            Empowering women and communities to drive sustainable change. Together we build resilience, equity, and a <span class="text-emerald-300 font-medium">greener future</span>.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="programs.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-[#022c22] font-medium hover:bg-white/90 transition">
+              <i data-feather="layers" class="feather"></i>
+              Our Programs
+            </a>
+            <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border-2 border-white text-white font-medium hover:bg-white/10 transition">
+              <i data-feather="mail" class="feather"></i>
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-on-scroll">
+            <h2 class="text-3xl md:text-4xl font-bold text-white inline-flex items-center gap-2">
+              <i data-feather="zap" class="feather text-emerald-300"></i>
+              Why <span class="text-emerald-300">Women</span> & <span class="text-emerald-300">Sustainability</span>?
+            </h2>
+            <p class="mt-4 text-white/90 text-lg max-w-xl">
+              When women lead, communities are more likely to adopt sustainable practices—from natural resource management to climate adaptation. Yet women often lack access to green skills, finance, and decision-making spaces. WASI exists to close that gap and amplify women’s role as agents of change.
+            </p>
+            <a href="about.html" class="mt-6 inline-flex items-center gap-2 text-emerald-300 font-medium hover:text-emerald-200 transition">
+              Learn more about WASI
+              <i data-feather="arrow-right" class="feather" style="width:1em;height:1em"></i>
+            </a>
+          </div>
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 animate-on-scroll delay-2">
+            <img
+              src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80"
+              alt="Women and nature"
+              class="w-full h-72 md:h-96 object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-[#064e3b] border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-white inline-flex items-center gap-2 animate-on-scroll">
+          <i data-feather="compass" class="feather text-emerald-300"></i>
+          What We <span class="text-emerald-300">Do</span>
+        </h2>
+        <p class="mt-4 text-emerald-200/90 max-w-2xl animate-on-scroll delay-1">We focus on three interconnected areas—each designed to put women at the center of a sustainable future.</p>
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-xl bg-[#022c22]/50 border border-white/10 text-center animate-on-scroll delay-1">
+            <span class="inline-flex w-14 h-14 rounded-xl bg-emerald-400/20 items-center justify-center text-emerald-300 mx-auto mb-4">
+              <i data-feather="briefcase" class="feather" style="width:1.75rem;height:1.75rem"></i>
+            </span>
+            <h3 class="font-semibold text-white text-lg">Green economy & livelihoods</h3>
+            <p class="mt-2 text-white/75 text-sm">Skills, jobs, and enterprise in the green sector.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-[#022c22]/50 border border-white/10 text-center animate-on-scroll delay-2">
+            <span class="inline-flex w-14 h-14 rounded-xl bg-emerald-400/20 items-center justify-center text-emerald-300 mx-auto mb-4">
+              <i data-feather="shield" class="feather" style="width:1.75rem;height:1.75rem"></i>
+            </span>
+            <h3 class="font-semibold text-white text-lg">Resilience & leadership</h3>
+            <p class="mt-2 text-white/75 text-sm">Climate-ready communities led by women.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-[#022c22]/50 border border-white/10 text-center animate-on-scroll delay-3">
+            <span class="inline-flex w-14 h-14 rounded-xl bg-emerald-400/20 items-center justify-center text-emerald-300 mx-auto mb-4">
+              <i data-feather="mic" class="feather" style="width:1.75rem;height:1.75rem"></i>
+            </span>
+            <h3 class="font-semibold text-white text-lg">Advocacy & policy</h3>
+            <p class="mt-2 text-white/75 text-sm">Shaping laws and practices for equity and the environment.</p>
+          </div>
+        </div>
+        <div class="mt-10 text-center animate-on-scroll delay-4">
+          <a href="programs.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border-2 border-emerald-300/60 text-emerald-300 font-medium hover:bg-emerald-300/10 transition">
+            Explore our programs
+            <i data-feather="arrow-right" class="feather" style="width:1em;height:1em"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-on-scroll">
+            <h2 class="text-3xl md:text-4xl font-bold text-white inline-flex items-center gap-2">
+              <i data-feather="message-circle" class="feather text-emerald-300"></i>
+              One Voice, <span class="text-emerald-300">Many Stories</span>
+            </h2>
+            <blockquote class="mt-6 pl-4 border-l-4 border-emerald-400/50 text-white/90 text-lg italic">
+              "WASI didn’t just train me—they helped me see myself as a leader. Today I run a small eco-business and mentor other women in my community."
+            </blockquote>
+            <p class="mt-4 text-emerald-200/90 text-sm">— Program participant</p>
+            <a href="impact.html" class="mt-6 inline-flex items-center gap-2 text-emerald-300 font-medium hover:text-emerald-200 transition">
+              Read more impact stories
+              <i data-feather="arrow-right" class="feather" style="width:1em;height:1em"></i>
+            </a>
+          </div>
+          <div class="flex flex-wrap gap-4 justify-center lg:justify-end">
+            <div class="text-center p-6 rounded-xl bg-white/5 border border-white/10 min-w-[140px] animate-on-scroll delay-2">
+              <p class="text-3xl md:text-4xl font-bold text-emerald-300">500+</p>
+              <p class="mt-1 text-sm text-white/80">Women reached</p>
+            </div>
+            <div class="text-center p-6 rounded-xl bg-white/5 border border-white/10 min-w-[140px] animate-on-scroll delay-3">
+              <p class="text-3xl md:text-4xl font-bold text-emerald-300">20+</p>
+              <p class="mt-1 text-sm text-white/80">Communities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-[#064e3b] border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-white text-center inline-flex items-center gap-2 w-full justify-center flex-wrap animate-on-scroll">
+          <i data-feather="heart" class="feather text-emerald-300"></i>
+          Get <span class="text-emerald-300">Involved</span>
+        </h2>
+        <p class="mt-4 text-emerald-200/90 text-center max-w-xl mx-auto animate-on-scroll delay-1">There are many ways to be part of our mission. Choose what fits you.</p>
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <a href="contact.html" class="block p-6 rounded-xl bg-[#022c22]/50 border border-white/10 hover:border-emerald-400/40 transition text-center group animate-on-scroll delay-1">
+            <i data-feather="handshake" class="feather text-emerald-300 mx-auto mb-3" style="width:2rem;height:2rem"></i>
+            <h3 class="font-semibold text-white group-hover:text-emerald-300 transition">Partner with us</h3>
+            <p class="mt-2 text-white/75 text-sm">NGOs, institutions, and businesses—let’s collaborate.</p>
+          </a>
+          <a href="contact.html" class="block p-6 rounded-xl bg-[#022c22]/50 border border-white/10 hover:border-emerald-400/40 transition text-center group animate-on-scroll delay-2">
+            <i data-feather="gift" class="feather text-emerald-300 mx-auto mb-3" style="width:2rem;height:2rem"></i>
+            <h3 class="font-semibold text-white group-hover:text-emerald-300 transition">Donate</h3>
+            <p class="mt-2 text-white/75 text-sm">Support our programs with a one-time or recurring gift.</p>
+          </a>
+          <a href="contact.html" class="block p-6 rounded-xl bg-[#022c22]/50 border border-white/10 hover:border-emerald-400/40 transition text-center group animate-on-scroll delay-3">
+            <i data-feather="users" class="feather text-emerald-300 mx-auto mb-3" style="width:2rem;height:2rem"></i>
+            <h3 class="font-semibold text-white group-hover:text-emerald-300 transition">Volunteer</h3>
+            <p class="mt-2 text-white/75 text-sm">Offer your time and skills to advance our work.</p>
+          </a>
+        </div>
+        <p class="mt-8 text-center text-white/80 text-sm animate-on-scroll delay-4">Have a question or idea? <a href="contact.html" class="text-emerald-300 hover:text-emerald-200 font-medium">Get in touch</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder">
+    <footer class="bg-[#022c22] border-t border-white/10 py-8 px-4 text-center text-white/80 text-sm">
+      &copy; <span id="footer-year"></span> WASI — Women Action for Sustainable Initiative
+    </footer>
+  </div>
+
+  <script src="js/load-components.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script>feather.replace();</script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs — WASI | Women Action for Sustainable Initiative</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wasi: { 950: '#022c22', 900: '#064e3b', 800: '#065f46', 700: '#047857' }
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; }
+    .feather { width: 1.25em; height: 1.25em; vertical-align: -0.2em; }
+  </style>
+</head>
+<body class="bg-[#022c22] text-white min-h-screen flex flex-col overflow-x-hidden">
+  <div id="header-placeholder">
+    <header class="sticky top-0 z-50 bg-[#022c22] border-b border-white/10">
+      <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center">
+        <span class="text-white font-bold">WASI</span>
+      </nav>
+    </header>
+  </div>
+
+  <main class="flex-1">
+    <section class="relative overflow-hidden py-16 md:py-24">
+      <img
+        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1600&q=80"
+        alt="Women in leadership"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-[#022c22]/85"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="max-w-2xl">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight inline-flex items-center gap-2 flex-wrap">
+            <i data-feather="folder" class="feather text-emerald-300 flex-shrink-0" style="width:2rem;height:2rem"></i>
+            Our <span class="text-emerald-300">Programs</span>
+          </h1>
+          <p class="mt-4 sm:mt-6 text-base sm:text-lg md:text-xl text-emerald-200">
+            Focused initiatives that combine women’s empowerment with environmental action.
+          </p>
+          <div class="mt-8 sm:mt-10 flex flex-wrap gap-4">
+            <a href="impact.html" class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg bg-white text-[#022c22] font-medium hover:bg-white/90 transition">
+              <i data-feather="trending-up" class="feather"></i>
+              See Our Impact
+            </a>
+            <a href="contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg border-2 border-white text-white font-medium hover:bg-white/10 transition">
+              <i data-feather="mail" class="feather"></i>
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="space-y-16">
+          <article class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center animate-on-scroll">
+            <div class="relative rounded-2xl overflow-hidden border border-white/10">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80"
+                alt="Women in green economy"
+                class="w-full h-72 object-cover"
+              />
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-300 text-sm font-medium mb-4">
+                <i data-feather="briefcase" class="feather" style="width:1em;height:1em"></i>
+                Program 1
+              </div>
+              <h2 class="text-3xl font-bold text-white">Women in <span class="text-emerald-300">Green Economy</span></h2>
+              <p class="mt-4 text-white/90 leading-relaxed">
+                We provide training and support for women entering sustainable livelihoods and green jobs. From renewable energy and agroecology to eco-enterprises, we help women build skills and access opportunities in the growing green economy.
+              </p>
+              <ul class="mt-6 space-y-2 text-white/85">
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Skills training and certification</li>
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Mentorship and networking</li>
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Access to green finance and markets</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center animate-on-scroll">
+            <div class="relative rounded-2xl overflow-hidden border border-white/10 order-2 lg:order-1">
+              <img
+                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80"
+                alt="Community resilience"
+                class="w-full h-72 object-cover"
+              />
+            </div>
+            <div class="order-1 lg:order-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-300 text-sm font-medium mb-4">
+                <i data-feather="users" class="feather" style="width:1em;height:1em"></i>
+                Program 2
+              </div>
+              <h2 class="text-3xl font-bold text-white"><span class="text-emerald-300">Community</span> Resilience</h2>
+              <p class="mt-4 text-white/90 leading-relaxed">
+                We work with vulnerable communities to build climate resilience and local leadership. Women are at the center of disaster preparedness, natural resource management, and adaptation planning.
+              </p>
+              <ul class="mt-6 space-y-2 text-white/85">
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Climate adaptation and preparedness</li>
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Women-led local committees</li>
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Sustainable resource use and conservation</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center animate-on-scroll">
+            <div class="relative rounded-2xl overflow-hidden border border-white/10">
+              <img
+                src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80"
+                alt="Advocacy and policy"
+                class="w-full h-72 object-cover"
+              />
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-300 text-sm font-medium mb-4">
+                <i data-feather="message-circle" class="feather" style="width:1em;height:1em"></i>
+                Program 3
+              </div>
+              <h2 class="text-3xl font-bold text-white"><span class="text-emerald-300">Advocacy</span> & Policy</h2>
+              <p class="mt-4 text-white/90 leading-relaxed">
+                We advocate for policies that support gender equality and environmental justice. Through research, campaigns, and dialogue with decision-makers, we ensure women’s voices shape laws and practices.
+              </p>
+              <ul class="mt-6 space-y-2 text-white/85">
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Policy research and briefs</li>
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Coalition building and campaigns</li>
+                <li class="inline-flex items-center gap-2"><i data-feather="check-circle" class="feather text-emerald-300" style="width:1.1em;height:1.1em"></i> Engagement with governments and UN processes</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-[#064e3b] border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl font-bold text-white mb-4 animate-on-scroll">Want to <span class="text-emerald-300">get involved</span>?</h2>
+        <p class="text-emerald-200 max-w-xl mx-auto mb-8">Partner with us, fund a program, or volunteer. Every action counts.</p>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-[#022c22] font-medium hover:bg-white/90 transition">
+          <i data-feather="mail" class="feather"></i>
+          Contact Us
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder">
+    <footer class="bg-[#022c22] border-t border-white/10 py-8 px-4 text-center text-white/80 text-sm">
+      &copy; <span id="footer-year"></span> WASI — Women Action for Sustainable Initiative
+    </footer>
+  </div>
+
+  <script src="js/load-components.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script>feather.replace();</script>
+</body>
+</html>
